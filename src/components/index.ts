@@ -1,4 +1,3 @@
-import CustomLoader from './CustomLoader';
-import PrimaryText from './PrimaryText';
-
-export {CustomLoader, PrimaryText};
+export { default as GuideOverlay } from "./GuideOverlay";
+export { default as FeedbackDisplay } from "./FeedbackDisplay";
+export { default as DebugOverlay } from "./DebugOverlay";

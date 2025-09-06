@@ -1,4 +1,3 @@
-import Home from './Home';
-import LogIn from './Login';
-import ModalScreen from './ModalScreen';
-export {LogIn, ModalScreen, Home};
+export { default as DocumentScannerSimple } from "./DocumentScannerDemo";
+export { default as DocumentScannerReal } from "./DocumentScannerReal";
+export { default as DocumentScannerMinimal } from "./DocumentScannerMinimal";
